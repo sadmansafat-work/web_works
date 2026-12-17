@@ -149,6 +149,29 @@
     </div>
   </aside>
 
+  <div class="upgrade-overlay" id="upgradePopup" aria-hidden="true">
+    <section class="upgrade-popup" role="dialog" aria-modal="true"
+      aria-labelledby="upgradeTitle" aria-describedby="upgradeDescription">
+      <button class="upgrade-close" id="closeUpgrade" type="button"
+        aria-label="পপআপ বন্ধ করুন">&times;</button>
+
+      <div class="upgrade-badge">রঙ প্রিমিয়াম</div>
+      <h2 id="upgradeTitle">আরও বিশেষ সুবিধা উপভোগ করুন</h2>
+      <p id="upgradeDescription">
+        প্রিমিয়াম সদস্য হয়ে নতুন কালেকশনের আগাম খবর ও সদস্যদের বিশেষ অফার পান।
+      </p>
+
+      <div class="upgrade-actions">
+        <a class="upgrade-cta" id="upgradeLink" href="#premium">
+          প্রিমিয়াম দেখুন
+        </a>
+        <button class="upgrade-later" id="upgradeLater" type="button">
+          এখন নয়
+        </button>
+      </div>
+    </section>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
