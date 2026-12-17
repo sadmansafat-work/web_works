@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>রঙ — পোশাকের দোকান</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="menu-button" id="openMenu" type="button"
+      aria-label="মেনু খুলুন" aria-controls="sidebar" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <a class="brand" href="#" aria-label="রঙ হোম">রঙ</a>
+
+    <div class="header-actions">
+      <button class="icon-button account-button" type="button">লগ ইন</button>
+      <button class="icon-button" type="button" aria-label="কার্ট">
+        কার্ট <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">নতুন কালেকশন · ২০২৬</div>
+        <h1>নিজের রঙে<br>সাজুন প্রতিদিন</h1>
+        <p>স্বাচ্ছন্দ্য আর ঐতিহ্যের ছোঁয়ায় বেছে নিন আপনার পছন্দের পোশাক।</p>
+        <a class="primary-button" href="#products">কালেকশন দেখুন</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="রঙিন পোশাকে মডেল"></div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-heading">
+        <div>
+          <h2>জনপ্রিয় পছন্দ</h2>
+          <p>আপনার জন্য বাছাই করা কিছু পণ্য</p>
+        </div>
+      </div>
+
+      <div class="filters" aria-label="পণ্য ফিল্টার">
+        <button class="filter selected" data-filter="সব" type="button">সব</button>
+        <button class="filter" data-filter="শাড়ি" type="button">শাড়ি</button>
+        <button class="filter" data-filter="পাঞ্জাবি" type="button">পাঞ্জাবি</button>
+        <button class="filter" data-filter="কুর্তি" type="button">কুর্তি</button>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="শাড়ি">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=80" alt="লাল শাড়ি">
+            <span class="tag">জনপ্রিয়</span>
+          </div>
+          <div class="product-info">
+            <h3>লাল ছোঁয়া শাড়ি</h3>
+            <p>সুতি · হাতে বোনা</p>
+            <div class="product-bottom">
+              <span class="price">৳ ২,৪৫০</span>
+              <button class="add-button" type="button">কার্টে যোগ</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="পাঞ্জাবি">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=80" alt="ঐতিহ্যবাহী পোশাক">
+            <span class="tag">নতুন</span>
+          </div>
+          <div class="product-info">
+            <h3>ঐতিহ্য পাঞ্জাবি</h3>
+            <p>আরামদায়ক সুতি কাপড়</p>
+            <div class="product-bottom">
+              <span class="price">৳ ১,৮৫০</span>
+              <button class="add-button" type="button">কার্টে যোগ</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="কুর্তি">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1583743814966-8936f37f4678?auto=format&fit=crop&w=700&q=80" alt="কুর্তি">
+          </div>
+          <div class="product-info">
+            <h3>প্রকৃতি কুর্তি</h3>
+            <p>হালকা কাপড় · দৈনন্দিন</p>
+            <div class="product-bottom">
+              <span class="price">৳ ১,২৫০</span>
+              <button class="add-button" type="button">কার্টে যোগ</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="শাড়ি">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=700&q=80" alt="নকশা করা শাড়ি">
+          </div>
+          <div class="product-info">
+            <h3>নকশি শাড়ি</h3>
+            <p>উৎসবের বিশেষ সংগ্রহ</p>
+            <div class="product-bottom">
+              <span class="price">৳ ৩,২০০</span>
+              <button class="add-button" type="button">কার্টে যোগ</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="premium-section" id="premium">
+      <div>
+        <h2>রঙ প্রিমিয়াম সদস্য হোন</h2>
+        <p>সদস্যদের জন্য বিশেষ অফার, নতুন কালেকশনের আগাম খবর এবং নির্বাচিত পণ্যে বাড়তি সুবিধা।</p>
+      </div>
+      <a href="#products">সদস্যতার সুবিধা দেখুন</a>
+    </section>
+  </main>
+
+  <footer id="contact">© ২০২৬ রঙ · আপনার পছন্দ, আপনার রঙ</footer>
+
+  <div class="backdrop" id="backdrop"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="প্রধান মেনু" aria-hidden="true">
+    <div class="sidebar-top">
+      <a class="brand" href="#">রঙ</a>
+      <button class="close-button" id="closeMenu" type="button"
+        aria-label="মেনু বন্ধ করুন">&times;</button>
+    </div>
+
+    <div class="sidebar-label">মেনু</div>
+    <nav>
+      <a href="#">হোম</a>
+      <a href="#products">সব পণ্য</a>
+      <a href="#products">শাড়ি</a>
+      <a href="#products">পাঞ্জাবি</a>
+      <a href="#products">কুর্তি</a>
+      <a href="#premium">প্রিমিয়াম সদস্যতা</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+
+    <div class="sidebar-premium">
+      <strong>রঙ প্রিমিয়াম</strong>
+      <p>সদস্যদের অফার ও নতুন কালেকশনের খবর এক জায়গায় দেখুন।</p>
+      <a href="#premium">সুবিধাগুলো দেখুন →</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
